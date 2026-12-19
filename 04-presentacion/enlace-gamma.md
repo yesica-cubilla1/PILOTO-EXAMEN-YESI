@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** [[GAMMA.APP](https://gamma.app/docs/Chiperia-Tierra-Colorada-factibilidad-de-la-linea-congelada-5xk8hx9be2xzj1u)]
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
