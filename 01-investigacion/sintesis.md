@@ -1,4 +1,6 @@
 # Síntesis (NotebookLM)
+**[[LINK NOTEBOOK LM(https://notebook.google.com/notebook/abe942b4-fac4-4853-ad8f-67f59e8eca0c)]
+
 
 **Pregunta de tu consigna:** la pregunta de tu módulo (figura en tu consigna de la carpeta `consignas/`).
 
